@@ -1,4 +1,4 @@
-{% set version = "3.54.1" %}
+{% set version = "3.55.0" %}
 {% set year = "2026" %}
 {% set version_split = version.split(".") %}
 {% set major = version_split[0] %}
@@ -13,7 +13,7 @@ package:
 
 source:
   url: https://www.sqlite.org/{{ year }}/sqlite-src-{{ version_coded }}.zip
-  sha256: 387e7f6cad4797b17848c07d453dc6606917bb356a6cfe5a3abafd38c240c71b
+  sha256: 253298b330bb5c78035db3334610b7aad3f03f92f6079a667ab22d58e3c91a8f
 
 build:
   skip: true  # [win and arm64]
